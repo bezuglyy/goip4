@@ -1,0 +1,10 @@
+
+send_sms:
+  name: Send SMS
+  fields:
+    line:
+      required: true
+    phone:
+      required: true
+    message:
+      required: true

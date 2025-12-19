@@ -1,0 +1,8 @@
+{
+  "name": "GoIP4 SMS Gateway",
+  "content_in_root": false,
+  "domains": [
+    "goip4"
+  ],
+  "homeassistant": "2025.12.0"
+}
