@@ -16,6 +16,6 @@ action:
   service: goip4.send_sms
   data:
     line: 2
-    phone: "79084596078"
+    phone: "XXXXXXXXXX"
     message: "Alarm triggered"
 ```
