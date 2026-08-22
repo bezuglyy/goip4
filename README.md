@@ -1,21 +1,31 @@
+# GoIP4 SMS/USSD (GST1610)
 
-# GoIP4 SMS Gateway
+Кастомная интеграция для [Home Assistant](https://www.home-assistant.io) · версия **1.3.1**.
 
-Home Assistant integration for GoIP GSM gateways (GST1610 firmware).
+![icon](custom_components/goip4/brand/icon.png)
 
-Repository: https://github.com/bezuglyy/goip4
+| | |
+|---|---|
+| Домен | `goip4` |
+| Версия | 1.3.1 |
+| Тип | custom integration |
 
-## Features
-- Send SMS via `goip4.send_sms`
-- Config Flow setup
-- HACS-ready
+## Описание
 
-## Example
-```yaml
-action:
-  service: goip4.send_sms
-  data:
-    line: 2
-    phone: "XXXXXXXXXX"
-    message: "Alarm triggered"
-```
+SMS/USSD шлюзы GoIP4 и GST1610: приём и отправка сообщений.
+
+## Возможности
+
+- Сенсоры и мониторинг состояния
+
+## Установка
+
+1. Скопируйте папку `custom_components/{domain}/` в каталог `custom_components/` конфигурации Home Assistant.
+2. Перезапустите Home Assistant.
+3. Настройки → Устройства и службы → Добавить интеграцию → **{mname}**.
+
+> Установка через HACS: добавьте репозиторий `https://github.com/bezuglyy/{repo}` как Custom repository (категория Integration).
+
+## Лицензия
+
+MIT
